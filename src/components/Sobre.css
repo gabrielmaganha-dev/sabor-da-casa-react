@@ -1,0 +1,41 @@
+.sobre {
+  background: linear-gradient(135deg, #fff9f3 0%, #fdf6ee 100%);
+}
+
+.sobre__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+.sobre__card {
+  background: var(--cor-branco);
+  border-radius: var(--radius);
+  padding: 36px 28px;
+  border: 1px solid var(--cor-borda);
+  box-shadow: var(--sombra);
+  transition: var(--transicao);
+  text-align: center;
+}
+
+.sobre__card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-forte);
+}
+
+.sobre__card-emoji {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.sobre__card-titulo {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.sobre__card-texto {
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}

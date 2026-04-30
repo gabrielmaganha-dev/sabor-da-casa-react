@@ -1,0 +1,135 @@
+.menu {
+  background: var(--cor-fundo);
+}
+
+.menu__filtros {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.menu__filtro-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border-radius: 50px;
+  border: 2px solid var(--cor-borda);
+  background: var(--cor-branco);
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: var(--transicao);
+}
+
+.menu__filtro-btn:hover {
+  border-color: var(--cor-secundaria);
+  color: var(--cor-primaria);
+}
+
+.menu__filtro-btn--ativo {
+  background: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+  color: var(--cor-branco);
+}
+
+.menu__contagem {
+  text-align: center;
+  color: var(--cor-texto-suave);
+  font-size: 0.9rem;
+  margin-bottom: 48px;
+}
+
+.menu__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 32px;
+  list-style: none;
+}
+
+.menu__card {
+  background: var(--cor-card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  transition: var(--transicao);
+  border: 1px solid var(--cor-borda);
+}
+
+.menu__card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-forte);
+}
+
+.menu__card-img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.menu__card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.menu__card:hover .menu__card-img {
+  transform: scale(1.05);
+}
+
+.menu__card-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 14px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  backdrop-filter: blur(8px);
+}
+
+.menu__card-badge--doce {
+  background: rgba(232, 192, 122, 0.9);
+  color: #5c3a1e;
+}
+
+.menu__card-badge--salgado {
+  background: rgba(200, 135, 74, 0.9);
+  color: white;
+}
+
+.menu__card-badge--sobremesa {
+  background: rgba(122, 59, 30, 0.9);
+  color: white;
+}
+
+.menu__card-corpo {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu__card-titulo {
+  font-size: 1.3rem;
+  color: var(--cor-primaria);
+}
+
+.menu__card-desc {
+  color: var(--cor-texto-suave);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.menu__card-info {
+  display: flex;
+  gap: 16px;
+  font-size: 0.88rem;
+  color: var(--cor-texto-suave);
+  padding-top: 8px;
+  border-top: 1px solid var(--cor-borda);
+}
